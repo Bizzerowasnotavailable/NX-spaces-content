@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "base_sandbox",
+      "title": "Base Sandbox",
+      "author": "NX-spaces team",
+      "version": "0.1.0",
+      "description": "Explore the plaza, collect 12 gold cubes, and reach the tower beacon.",
+      "file": "packs/base_sandbox.nxgame",
+      "size": 249212,
+      "sha256": "2194ae30c0c5bf9634e7b091c9cd7e54e153a26c82db99b82462088883af74b9",
+      "icon": "games/base_sandbox/activity.png"
+    }
+  ]
+}
