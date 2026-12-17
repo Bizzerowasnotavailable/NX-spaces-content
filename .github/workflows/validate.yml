@@ -1,0 +1,39 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    name: Validate content
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout NX-spaces pack tool
+        uses: actions/checkout@v4
+        with:
+          repository: Bizzerowasnotavailable/NX-spaces
+          path: .nxspaces-tool
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - name: Build pack tool
+        run: cargo build --release --manifest-path .nxspaces-tool/tools/nxspaces/Cargo.toml
+
+      - name: Validate game sources
+        run: |
+          set -e
+          for dir in games/*/; do
+            echo "Validating $dir"
+            ./.nxspaces-tool/tools/nxspaces/target/release/nxspaces validate "$dir"
+          done
+
+      - name: Check packs match sources
+        run: python3 scripts/check_packs.py
+
+      - name: Check index.json
+        run: python3 scripts/update_index.py --check
