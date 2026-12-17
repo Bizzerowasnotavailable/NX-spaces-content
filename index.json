@@ -11,6 +11,17 @@
       "size": 249212,
       "sha256": "2194ae30c0c5bf9634e7b091c9cd7e54e153a26c82db99b82462088883af74b9",
       "icon": "games/base_sandbox/activity.png"
+    },
+    {
+      "id": "sky_steps",
+      "title": "Sky Steps",
+      "author": "NX-spaces community",
+      "version": "0.1.0",
+      "description": "Climb the floating steps and collect five stars to light the sky beacon.",
+      "file": "packs/sky_steps.nxgame",
+      "size": 7534,
+      "sha256": "d743fd46ea880f25e7154fca5e3d63352c6b799ae51165739bc1893fbcac7ce3",
+      "icon": "games/sky_steps/activity.png"
     }
   ]
 }

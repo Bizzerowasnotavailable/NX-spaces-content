@@ -16,6 +16,7 @@ Get the client from [NX-spaces releases / dist](https://github.com/Bizzerowasnot
 | Game | Author | Version |
 | --- | --- | --- |
 | Base Sandbox | NX-spaces team | 0.1.0 |
+| Sky Steps | NX-spaces community | 0.1.0 |
 
 The full list is in [`index.json`](index.json).
 
